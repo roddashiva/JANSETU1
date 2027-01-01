@@ -24,6 +24,7 @@ function getTransporter() {
 
 async function sendPasswordResetEmail(toEmail, resetLink) {
   if (!isConfigured()) {
+    if (process.env.NODE_ENV === "production") return { sent: false, reason: "smtp_not_configured" };
     console.log(`[mail] SMTP not configured -- would have sent password reset link to ${toEmail}:`);
     console.log(`[mail] ${resetLink}`);
     return { sent: false, reason: "smtp_not_configured" };

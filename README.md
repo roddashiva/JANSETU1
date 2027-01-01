@@ -8,6 +8,27 @@ interactive map — built for a student full-stack project using entirely free /
 
 ---
 
+## Deploy to Render
+
+[Deploy JanSetu on Render](https://render.com/deploy?repo=https://github.com/roddashiva/JANSETU1)
+
+Review the free web service and approve the Blueprint. Render generates a private JWT secret.
+Express serves the React build and API at the same URL. Check `/api/health` and reload `/explore`.
+
+**Demo storage is temporary.** Use dummy accounts until you set up MongoDB. Restarts, sleep and
+redeploys can erase local users and trips. They do not migrate to MongoDB automatically.
+
+For persistent storage, add the service's outbound IP ranges to your Atlas network access list.
+Set `DATABASE_URL` in Render's Environment settings to an Atlas URI for the JanSetu database,
+using a database user with read/write access to that database. Restart the service.
+Startup inserts missing catalog IDs without replacing existing records.
+If a configured database is unavailable, startup fails to avoid saving new data in temporary files.
+
+For live weather set `WEATHER_API_KEY`. Password reset delivery requires an email provider.
+Render free services block common SMTP ports, so use a supported alternative port with STARTTLS
+or change the mailer to an HTTPS provider. Production never prints reset links.
+Set `CLIENT_URL` only for a custom origin. Keep all credentials out of GitHub.
+
 ## 1. Project Structure
 
 ```
@@ -48,7 +69,7 @@ JANSETU/
 - **Maps:** OpenStreetMap tiles + Leaflet, geocoding via OSM Nominatim (free, no key)
 - **Routing:** Real road routes via OSRM's free public routing API (no key) -- with an automatic straight-line fallback if it's unreachable
 - **Weather:** OpenWeatherMap free tier (needs a free API key — see below)
-- **Email:** Real password-reset emails via SMTP (Nodemailer) -- logs the reset link to the console instead if SMTP isn't configured, so the flow still works locally without a mail account
+- **Email:** Real password-reset emails via SMTP (Nodemailer) -- logs the reset link to the console in development if SMTP isn't configured, so the flow still works locally without a mail account
 - **Auth:** JWT + bcrypt password hashing (passwords are never stored in plain text)
 
 ## 3. Installation
@@ -89,14 +110,8 @@ To switch to real MongoDB:
 1. Get a connection string — either a local install (`mongodb://localhost:27017/jansetu`) or a free
    [MongoDB Atlas](https://www.mongodb.com/cloud/atlas/register) cluster.
 2. Set `DATABASE_URL` in `backend/.env` to that string.
-3. Load the sample destinations/states/hidden-gems into it:
-   ```bash
-   cd backend
-   npm run seed
-   ```
-4. Start the backend as normal (`npm run dev`) — it logs `[db] Connected to MongoDB.` on success. If the
-   connection fails for any reason, it logs a warning and **automatically falls back to the JSON files**
-   instead of crashing.
+3. Start the backend. It adds missing catalog entries automatically. To run this separately,
+   use `npm run seed --prefix backend` from the project root.
 
 Users and trips aren't seeded — they're created naturally as people sign up and plan trips, in whichever
 store is active.
@@ -116,7 +131,7 @@ SMTP_PASS=your_mailtrap_password
 MAIL_FROM="JanSetu <no-reply@jansetu.app>"
 ```
 
-If these are left blank, JanSetu doesn't fail the request — it logs the reset link to the backend
+In local development, if these are left blank, JanSetu doesn't fail the request — it logs the reset link to the backend
 console instead, so you can still test the full flow locally by copying that link.
 
 ## 7. Routing (real road routes, already on by default)
