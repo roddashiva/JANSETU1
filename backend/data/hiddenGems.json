@@ -1,0 +1,80 @@
+[
+  {
+    "id": "sanapur-lake",
+    "name": "Sanapur Lake",
+    "state": "karnataka",
+    "nearDestination": "hampi",
+    "category": "Nature",
+    "description": "A turquoise reservoir framed by boulders, popular for cliff jumping and coracle rides, just outside Hampi's main ruins.",
+    "whySpecial": "Most tourists skip it in favor of the temples, leaving the lake calm and uncrowded.",
+    "suitableInterests": ["Nature", "Adventure"],
+    "bestTimeToVisit": "October to February",
+    "budgetLevel": "Low",
+    "travelTips": "Cross the river by coracle from Virupapur Gaddi; go early morning for the best light."
+  },
+  {
+    "id": "borra-caves",
+    "name": "Borra Caves",
+    "state": "andhra-pradesh",
+    "nearDestination": "araku-valley",
+    "category": "Nature",
+    "description": "Million-year-old limestone caves with dramatic stalactite and stalagmite formations near Ananthagiri hills.",
+    "whySpecial": "A geological wonder overshadowed by Araku's coffee-and-hills reputation.",
+    "suitableInterests": ["Nature", "Adventure"],
+    "bestTimeToVisit": "October to February",
+    "budgetLevel": "Low",
+    "travelTips": "Combine with the Araku train ride; wear shoes with good grip, the cave floor is slippery."
+  },
+  {
+    "id": "komic-village",
+    "name": "Komic Village",
+    "state": "himachal-pradesh",
+    "nearDestination": "spiti-valley",
+    "category": "Adventure",
+    "description": "One of the highest motorable villages in the world, home to a 500-year-old monastery.",
+    "whySpecial": "Far less visited than Kaza or Key Monastery despite being just as dramatic.",
+    "suitableInterests": ["Adventure", "Culture"],
+    "bestTimeToVisit": "June to September",
+    "budgetLevel": "Medium",
+    "travelTips": "Roads are rough; hire a local driver familiar with high-altitude routes."
+  },
+  {
+    "id": "kuldhara",
+    "name": "Kuldhara Abandoned Village",
+    "state": "rajasthan",
+    "nearDestination": "jaisalmer",
+    "category": "Heritage",
+    "description": "A centuries-old village abandoned overnight by its residents, now preserved as a haunting desert ruin.",
+    "whySpecial": "A rare, well-preserved ghost village that most Jaisalmer itineraries skip entirely.",
+    "suitableInterests": ["History", "Culture"],
+    "bestTimeToVisit": "November to February",
+    "budgetLevel": "Low",
+    "travelTips": "Best visited near sunset for photography; go with a guide for the local legends."
+  },
+  {
+    "id": "nongriat-root-bridge",
+    "name": "Double Decker Living Root Bridge",
+    "state": "meghalaya",
+    "nearDestination": "cherrapunji",
+    "category": "Nature",
+    "description": "A bridge of living tree roots grown over generations by the Khasi people, deep in the Nongriat valley.",
+    "whySpecial": "Reaching it requires a real trek, keeping crowds far smaller than the main waterfalls.",
+    "suitableInterests": ["Nature", "Adventure"],
+    "bestTimeToVisit": "September to May",
+    "budgetLevel": "Low",
+    "travelTips": "Start the trek by 8am; carry snacks and cash, there are no ATMs in the valley."
+  },
+  {
+    "id": "meesapulimala",
+    "name": "Meesapulimala Trek",
+    "state": "kerala",
+    "nearDestination": "munnar",
+    "category": "Adventure",
+    "description": "The second-highest peak in the Western Ghats, with grassland trails and sweeping valley views.",
+    "whySpecial": "Overlooked in favor of the more commercial Munnar tea-garden circuit.",
+    "suitableInterests": ["Adventure", "Nature"],
+    "bestTimeToVisit": "September to May",
+    "budgetLevel": "Medium",
+    "travelTips": "Permits and a local guide are required; book through Kolukkumalai estate contacts."
+  }
+]

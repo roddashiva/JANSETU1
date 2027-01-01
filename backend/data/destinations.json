@@ -1,0 +1,549 @@
+[
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "state": "karnataka",
+    "lat": 15.335,
+    "lng": 76.46,
+    "description": "A UNESCO World Heritage village of ruined temples and boulder-strewn landscapes, once the capital of the Vijayanagara Empire.",
+    "attractions": [
+      "Virupaksha Temple",
+      "Vittala Temple & Stone Chariot",
+      "Hampi Bazaar",
+      "Matanga Hill"
+    ],
+    "hiddenGems": [
+      "Sanapur Lake",
+      "Anjaneya Hill sunrise point"
+    ],
+    "localFood": [
+      "Jolada Rotti",
+      "Bisi Bele Bath",
+      "Filter coffee"
+    ],
+    "culturalExperiences": [
+      "Coracle ride on the Tungabhadra",
+      "Hampi Utsav folk performances"
+    ],
+    "bestTimeToVisit": "October to February",
+    "recommendedDurationDays": 3,
+    "budgetRange": {
+      "min": 8000,
+      "max": 15000,
+      "per": "person"
+    },
+    "travelTips": "Rent a bicycle to explore ruins spread over a wide area; carry water and a hat.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Virupaksha Temple",
+        "lat": 15.35,
+        "lng": 76.47
+      },
+      {
+        "type": "attraction",
+        "label": "Vittala Temple & Stone Chariot",
+        "lat": 15.323,
+        "lng": 76.478
+      },
+      {
+        "type": "attraction",
+        "label": "Hampi Bazaar",
+        "lat": 15.355,
+        "lng": 76.445
+      },
+      {
+        "type": "attraction",
+        "label": "Matanga Hill",
+        "lat": 15.317,
+        "lng": 76.45
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Sanapur Lake",
+        "lat": 15.365,
+        "lng": 76.485
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Anjaneya Hill sunrise point",
+        "lat": 15.307,
+        "lng": 76.44
+      },
+      {
+        "type": "hotel",
+        "label": "Hampi hotel/stay area",
+        "lat": 15.34,
+        "lng": 76.455
+      },
+      {
+        "type": "food",
+        "label": "Hampi local food street",
+        "lat": 15.329,
+        "lng": 76.466
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 15.375,
+        "lng": 76.43
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 15.3,
+        "lng": 76.49
+      }
+    ]
+  },
+  {
+    "id": "araku-valley",
+    "name": "Araku Valley",
+    "state": "andhra-pradesh",
+    "lat": 18.328,
+    "lng": 82.878,
+    "description": "A misty hill station in the Eastern Ghats known for coffee plantations, tribal culture, and the scenic Kirandul railway line.",
+    "attractions": [
+      "Araku Valley View Point",
+      "Borra Caves",
+      "Tribal Museum"
+    ],
+    "hiddenGems": [
+      "Chaparai waterfalls",
+      "Katiki waterfalls"
+    ],
+    "localFood": [
+      "Araku filter coffee",
+      "Bamboo chicken",
+      "Local tribal millet dishes"
+    ],
+    "culturalExperiences": [
+      "Tribal handicraft markets",
+      "Padmapuram Botanical Gardens"
+    ],
+    "bestTimeToVisit": "October to March",
+    "recommendedDurationDays": 2,
+    "budgetRange": {
+      "min": 6000,
+      "max": 12000,
+      "per": "person"
+    },
+    "travelTips": "Take the Kirandul Passenger train from Visakhapatnam for one of India's most scenic rail journeys.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Araku Valley View Point",
+        "lat": 18.343,
+        "lng": 82.888
+      },
+      {
+        "type": "attraction",
+        "label": "Borra Caves",
+        "lat": 18.316,
+        "lng": 82.896
+      },
+      {
+        "type": "attraction",
+        "label": "Tribal Museum",
+        "lat": 18.348,
+        "lng": 82.863
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Chaparai waterfalls",
+        "lat": 18.358,
+        "lng": 82.903
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Katiki waterfalls",
+        "lat": 18.3,
+        "lng": 82.858
+      },
+      {
+        "type": "hotel",
+        "label": "Araku Valley hotel/stay area",
+        "lat": 18.333,
+        "lng": 82.873
+      },
+      {
+        "type": "food",
+        "label": "Araku Valley local food street",
+        "lat": 18.322,
+        "lng": 82.884
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 18.368,
+        "lng": 82.848
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 18.293,
+        "lng": 82.908
+      }
+    ]
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar",
+    "state": "kerala",
+    "lat": 10.089,
+    "lng": 77.059,
+    "description": "Rolling tea estates and misty peaks in the Western Ghats of Kerala.",
+    "attractions": [
+      "Tea Museum",
+      "Eravikulam National Park",
+      "Mattupetty Dam"
+    ],
+    "hiddenGems": [
+      "Meesapulimala trek",
+      "Lockhart Gap"
+    ],
+    "localFood": [
+      "Kerala sadya",
+      "Appam with stew",
+      "Karimeen fry"
+    ],
+    "culturalExperiences": [
+      "Tea plantation walks",
+      "Kathakali performance"
+    ],
+    "bestTimeToVisit": "September to May",
+    "recommendedDurationDays": 3,
+    "budgetRange": {
+      "min": 9000,
+      "max": 18000,
+      "per": "person"
+    },
+    "travelTips": "Book stays away from the town center for quieter estate views.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Tea Museum",
+        "lat": 10.104,
+        "lng": 77.069
+      },
+      {
+        "type": "attraction",
+        "label": "Eravikulam National Park",
+        "lat": 10.077,
+        "lng": 77.077
+      },
+      {
+        "type": "attraction",
+        "label": "Mattupetty Dam",
+        "lat": 10.109,
+        "lng": 77.044
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Meesapulimala trek",
+        "lat": 10.119,
+        "lng": 77.084
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Lockhart Gap",
+        "lat": 10.061,
+        "lng": 77.039
+      },
+      {
+        "type": "hotel",
+        "label": "Munnar hotel/stay area",
+        "lat": 10.094,
+        "lng": 77.054
+      },
+      {
+        "type": "food",
+        "label": "Munnar local food street",
+        "lat": 10.083,
+        "lng": 77.065
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 10.129,
+        "lng": 77.029
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 10.054,
+        "lng": 77.089
+      }
+    ]
+  },
+  {
+    "id": "spiti-valley",
+    "name": "Spiti Valley",
+    "state": "himachal-pradesh",
+    "lat": 32.247,
+    "lng": 78.033,
+    "description": "A high-altitude cold desert with ancient monasteries and dramatic Himalayan landscapes.",
+    "attractions": [
+      "Key Monastery",
+      "Chandratal Lake",
+      "Kaza market"
+    ],
+    "hiddenGems": [
+      "Langza fossil village",
+      "Komic - one of the world's highest villages"
+    ],
+    "localFood": [
+      "Thukpa",
+      "Momos",
+      "Butter tea"
+    ],
+    "culturalExperiences": [
+      "Monastery stays",
+      "Local Buddhist festivals"
+    ],
+    "bestTimeToVisit": "May to October",
+    "recommendedDurationDays": 5,
+    "budgetRange": {
+      "min": 15000,
+      "max": 28000,
+      "per": "person"
+    },
+    "travelTips": "Acclimatize for a day before going above 4000m; carry cash as ATMs are rare.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Key Monastery",
+        "lat": 32.262,
+        "lng": 78.043
+      },
+      {
+        "type": "attraction",
+        "label": "Chandratal Lake",
+        "lat": 32.235,
+        "lng": 78.051
+      },
+      {
+        "type": "attraction",
+        "label": "Kaza market",
+        "lat": 32.267,
+        "lng": 78.018
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Langza fossil village",
+        "lat": 32.277,
+        "lng": 78.058
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Komic - one of the world's highest villages",
+        "lat": 32.219,
+        "lng": 78.013
+      },
+      {
+        "type": "hotel",
+        "label": "Spiti Valley hotel/stay area",
+        "lat": 32.252,
+        "lng": 78.028
+      },
+      {
+        "type": "food",
+        "label": "Spiti Valley local food street",
+        "lat": 32.241,
+        "lng": 78.039
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 32.287,
+        "lng": 78.003
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 32.212,
+        "lng": 78.063
+      }
+    ]
+  },
+  {
+    "id": "jaisalmer",
+    "name": "Jaisalmer",
+    "state": "rajasthan",
+    "lat": 26.915,
+    "lng": 70.908,
+    "description": "The Golden City rising from the Thar Desert, famous for its sandstone fort and desert safaris.",
+    "attractions": [
+      "Jaisalmer Fort",
+      "Patwon Ki Haveli",
+      "Gadisar Lake"
+    ],
+    "hiddenGems": [
+      "Kuldhara abandoned village",
+      "Khaba Fort"
+    ],
+    "localFood": [
+      "Dal Baati Churma",
+      "Ker Sangri",
+      "Rajasthani thali"
+    ],
+    "culturalExperiences": [
+      "Camel safari and desert camping",
+      "Folk music under the stars"
+    ],
+    "bestTimeToVisit": "November to February",
+    "recommendedDurationDays": 3,
+    "budgetRange": {
+      "min": 8000,
+      "max": 16000,
+      "per": "person"
+    },
+    "travelTips": "Avoid visiting in peak summer; desert camps get cold at night even in winter.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Jaisalmer Fort",
+        "lat": 26.93,
+        "lng": 70.918
+      },
+      {
+        "type": "attraction",
+        "label": "Patwon Ki Haveli",
+        "lat": 26.903,
+        "lng": 70.926
+      },
+      {
+        "type": "attraction",
+        "label": "Gadisar Lake",
+        "lat": 26.935,
+        "lng": 70.893
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Kuldhara abandoned village",
+        "lat": 26.945,
+        "lng": 70.933
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Khaba Fort",
+        "lat": 26.887,
+        "lng": 70.888
+      },
+      {
+        "type": "hotel",
+        "label": "Jaisalmer hotel/stay area",
+        "lat": 26.92,
+        "lng": 70.903
+      },
+      {
+        "type": "food",
+        "label": "Jaisalmer local food street",
+        "lat": 26.909,
+        "lng": 70.914
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 26.955,
+        "lng": 70.878
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 26.88,
+        "lng": 70.938
+      }
+    ]
+  },
+  {
+    "id": "cherrapunji",
+    "name": "Cherrapunji",
+    "state": "meghalaya",
+    "lat": 25.3,
+    "lng": 91.7,
+    "description": "One of the wettest places on Earth, home to living root bridges and dramatic waterfalls.",
+    "attractions": [
+      "Nohkalikai Falls",
+      "Mawsmai Cave",
+      "Seven Sisters Falls"
+    ],
+    "hiddenGems": [
+      "Double Decker Living Root Bridge, Nongriat",
+      "Dainthlen Falls"
+    ],
+    "localFood": [
+      "Jadoh",
+      "Tungrymbai",
+      "Khasi red rice"
+    ],
+    "culturalExperiences": [
+      "Khasi village homestays",
+      "Root bridge trekking"
+    ],
+    "bestTimeToVisit": "September to May",
+    "recommendedDurationDays": 3,
+    "budgetRange": {
+      "min": 9000,
+      "max": 17000,
+      "per": "person"
+    },
+    "travelTips": "The Nongriat root bridge trek involves ~3500 steps each way; start early.",
+    "pointsOfInterest": [
+      {
+        "type": "attraction",
+        "label": "Nohkalikai Falls",
+        "lat": 25.315,
+        "lng": 91.71
+      },
+      {
+        "type": "attraction",
+        "label": "Mawsmai Cave",
+        "lat": 25.288,
+        "lng": 91.718
+      },
+      {
+        "type": "attraction",
+        "label": "Seven Sisters Falls",
+        "lat": 25.32,
+        "lng": 91.685
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Double Decker Living Root Bridge, Nongriat",
+        "lat": 25.33,
+        "lng": 91.725
+      },
+      {
+        "type": "hiddenGem",
+        "label": "Dainthlen Falls",
+        "lat": 25.272,
+        "lng": 91.68
+      },
+      {
+        "type": "hotel",
+        "label": "Cherrapunji hotel/stay area",
+        "lat": 25.305,
+        "lng": 91.695
+      },
+      {
+        "type": "food",
+        "label": "Cherrapunji local food street",
+        "lat": 25.294,
+        "lng": 91.706
+      },
+      {
+        "type": "railway",
+        "label": "Nearest railway station",
+        "lat": 25.34,
+        "lng": 91.67
+      },
+      {
+        "type": "bus",
+        "label": "Nearest bus station",
+        "lat": 25.265,
+        "lng": 91.73
+      }
+    ]
+  }
+]

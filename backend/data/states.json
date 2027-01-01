@@ -1,0 +1,8 @@
+[
+  { "id": "andhra-pradesh", "name": "Andhra Pradesh", "region": "South India" },
+  { "id": "karnataka", "name": "Karnataka", "region": "South India" },
+  { "id": "kerala", "name": "Kerala", "region": "South India" },
+  { "id": "himachal-pradesh", "name": "Himachal Pradesh", "region": "North India" },
+  { "id": "rajasthan", "name": "Rajasthan", "region": "North India" },
+  { "id": "meghalaya", "name": "Meghalaya", "region": "Northeast India" }
+]
